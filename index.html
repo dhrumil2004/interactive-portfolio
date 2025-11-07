@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Interactive Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Dhrumil Solanki</h1>
+      <p>Frontend Developer</p>
+      <button id="themeToggle">Switch To Dark Mode</button>
+    </header>
+
+    <main>
+      <section class="about">
+        <h2>About Me</h2>
+        <p>Hello I'm Dhrumil, a web developer.</p>
+      </section>
+
+      <section class="projects">
+        <h2>My Projects</h2>
+
+        <div class="project-card" data-name="Resume Project">Resume Project</div>
+
+        <div class="project-card" data-name="Portfolio Website">Portfolio Project</div>
+
+        <div class="project-card" data-name="To-Do App">To-Do App</div>
+      </section>
+
+      <section class="contact">
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+          <input type="text" id="name" placeholder="Your Name" required />
+          <input type="email" id="email" placeholder="Your Email" required />
+          <textarea id="message" rows="4" placeholder="Your Message"></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </section>
+
+      <section class="history">
+        <h2>Last Form Submitted</h2>
+        <div id="lastSubmission">No Data Yet.</div>
+      </section>
+    </main>
+
+    <footer>&copy; 2025 Dhrumil Solanki.</footer>
+    <script src="script.js"></script>
+  </body>
+</html>

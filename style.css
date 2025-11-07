@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f4f4;
+  color: #333;
+  transition: all 0.3s ease;
+}
+header {
+  text-align: center;
+  background: #007bff;
+  color: white;
+  padding: 20px;
+}
+header button {
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background: white;
+  color: #007bff;
+  cursor: pointer;
+}
+header button:hover {
+  background: #eaeaea;
+}
+main {
+  padding: 20px;
+  width: 80%;
+  margin: 0 auto;
+}
+section {
+  margin-bottom: 40px;
+}
+section h2 {
+  margin-bottom: 20px;
+  color: #007bff;
+}
+.project-card {
+  background: white;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+.project-card:hover {
+  transform: scale(1.02);
+}
+form input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+form button {
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+form button:hover {
+  background-color: #0056b3;
+}
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #007bff;
+  color: white;
+}
+.dark {
+  background: #222;
+  color: white;
+}
+.dark header {
+  background: #111;
+}
+.dark header button {
+  background: #333;
+  color: white;
+}
+.dark header button:hover {
+  background: #555;
+}
+.dark main {
+  background: #222;
+}
+.dark section h2 {
+  color: #66b2ff;
+}
+.dark form input,
+.dark textarea {
+  background: #333;
+  color: white;
+  border: 1px solid #555;
+}
+.dark form input::placeholder,
+.dark textarea::placeholder {   
+  color: #bbb;
+}
+.dark form button {
+  background-color: #555;
+  color: white;
+}
+.dark form button:hover {
+  background-color: #777;
+}
+.dark .project-card {
+  background: #333;
+  color: white;
+}
+.dark footer {
+  background: #111;
+}
